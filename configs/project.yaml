@@ -1,0 +1,46 @@
+project_name: sign2text-asl-yolo
+raw_data_dir: "data/raw/archive (10)"
+kaggle_slug: grassknoted/asl-alphabet
+yolo_data_dir: data/yolo_asl
+
+classes:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - I
+  - J
+  - K
+  - L
+  - M
+  - N
+  - O
+  - P
+  - Q
+  - R
+  - S
+  - T
+  - U
+  - V
+  - W
+  - X
+  - Y
+  - Z
+  - del
+  - nothing
+  - space
+
+train:
+  base_model: yolov8n.pt
+  epochs: 1
+  imgsz: 224
+  batch: 2
+  patience: 1
+  seed: 42
+  val_ratio: 0.15
+  test_ratio: 0.05
+  max_images_per_class: 20

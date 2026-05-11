@@ -1,0 +1,36 @@
+# Environnement Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Données
+data/raw/
+data/yolo_asl/
+
+# Résultats d'entraînement YOLO
+runs/
+*.pt
+*.onnx
+
+# ZenML / MLflow
+.zen/
+.mlflow/
+mlruns/
+runs/mlflow/
+
+# Variables d'environnement
+.env
+
+# Notebooks temporaires
+.ipynb_checkpoints/
+
+# Logs
+*.log
